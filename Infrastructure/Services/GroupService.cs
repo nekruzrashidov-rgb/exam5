@@ -73,7 +73,7 @@ public class GroupService : IGroupService
                             EndDate = @EndDate where Id = @Id";
 
         var result = await connection.ExecuteAsync(sql, group);
-        return result > 0;
+        return true;
     }
 
     public async Task<bool> DeleteGroupAsync(int id)

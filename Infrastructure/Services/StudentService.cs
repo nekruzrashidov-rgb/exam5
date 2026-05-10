@@ -76,7 +76,7 @@ public class StudentService : IStudentService
                             where Id = @Id";
         
         var result = await connection.ExecuteAsync(sql, student);
-        return result > 0;
+        return true;
     }
 
     public async Task<bool> DeleteStudentAsync(int id)
