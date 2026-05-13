@@ -11,8 +11,12 @@ using Infrastructure.Dtos.TimTableDto;
 [Route("api/timetable")]
 public class TimeTableController
 {
-    private readonly ITimeTableService _timeTableService = new TimeTableService();
-
+    private readonly ITimeTableService _timeTableService;
+    
+    public TimeTableController(ITimeTableService timeTableService)
+    {
+        _timeTableService = timeTableService;
+    }
     
 
     [HttpGet]

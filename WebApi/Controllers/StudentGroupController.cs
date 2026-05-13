@@ -11,7 +11,11 @@ using Infrastructure.Services;
 [Route("api/studentgroup")]
 public class StudentGroupsController
 {
-    private readonly IStudentGroups _studentGroups = new StudentGroupService();
+    private readonly IStudentGroups _studentGroups;
+    public StudentGroupsController(IStudentGroups studentGroups)
+    {
+        _studentGroups = studentGroups;
+    }
 
 
     [HttpGet]

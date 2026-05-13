@@ -11,8 +11,13 @@ using Infrastructure.Services;
 [Route("api/group")]
 public class GroupController
 {
-    private readonly IGroupService _groupService = new GroupService();
+    private readonly IGroupService _groupService;
+    public GroupController(IGroupService groupService)
+    {
+        _groupService = groupService;
+    }
 
+    
     [HttpGet]
     public async Task<List<GetGroupDto>> GetGroupsAsync()
     {

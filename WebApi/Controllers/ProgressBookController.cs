@@ -13,9 +13,12 @@ using Infrastructure.Dtos.ProgresBookDto;
 [Route("api/progressbook")]
 public class ProgressBookController
 {
-    private readonly IProgressBook _progressBookService = new ProgressBookService();
+    private readonly IProgressBook _progressBookService;
+    public ProgressBookController(IProgressBook progressBookService)
+    {
+        _progressBookService = progressBookService;
+    }
 
-    
 
     [HttpGet]
     public async Task<List<GetProgresBookDto>> GetProgressBookAsync()

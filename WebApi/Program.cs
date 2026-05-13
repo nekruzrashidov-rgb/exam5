@@ -1,5 +1,7 @@
+using Infrastructure.Data;
 using Infrastructure.Interface;
 using Infrastructure.Services;
+using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,6 +16,23 @@ builder.Services.AddScoped<IGroupService, GroupService>();
 builder.Services.AddScoped<IStudentService, StudentService>();
 builder.Services.AddScoped<ITimeTableService, TimeTableService>();
 builder.Services.AddScoped<IProgressBook, ProgressBookService>();
+builder.Services.AddScoped<DataContext>();
+
+
+Log.Logger = new LoggerConfiguration()
+    .ReadFrom.Configuration(builder.Configuration)
+    .Enrich.FromLogContext()
+    .Enrich.WithMachineName()
+    .Enrich.WithThreadId()
+    .WriteTo.Console()
+    .WriteTo.File("logs/log-.txt",rollingInterval: RollingInterval.Day)
+    .CreateLogger();
+
+
+
+builder.Host.UseSerilog();
+
+
 
 var app = builder.Build();
 

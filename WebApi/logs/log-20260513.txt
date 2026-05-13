@@ -1,0 +1,29 @@
+2026-05-13 14:26:32.470 +05:00 [INF] Now listening on: http://localhost:5020
+2026-05-13 14:26:32.536 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-13 14:26:32.542 +05:00 [INF] Hosting environment: Development
+2026-05-13 14:26:32.545 +05:00 [INF] Content root path: C:\Users\2026\OneDrive\Desktop\.Net1\week2\Less-1\cww\WebApi
+2026-05-13 14:26:47.254 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/ - null null
+2026-05-13 14:26:47.330 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-05-13 14:26:47.341 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/ - 404 0 null 88.1525ms
+2026-05-13 14:26:47.362 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5020/, Response status code: 404
+2026-05-13 14:26:53.177 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/index.html - null null
+2026-05-13 14:26:53.278 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/index.html - 304 null null 101.5033ms
+2026-05-13 14:26:53.293 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui.css - null null
+2026-05-13 14:26:53.298 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/index.css - null null
+2026-05-13 14:26:53.299 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui-bundle.js - null null
+2026-05-13 14:26:53.299 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui-standalone-preset.js - null null
+2026-05-13 14:26:53.307 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/index.js - null null
+2026-05-13 14:26:53.374 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/index.css - 304 null null 76.2037ms
+2026-05-13 14:26:53.374 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui.css - 304 null null 80.5444ms
+2026-05-13 14:26:53.400 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui-bundle.js - 304 null null 101.171ms
+2026-05-13 14:26:53.402 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/swagger-ui-standalone-preset.js - 304 null null 102.5936ms
+2026-05-13 14:26:53.414 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/index.js - 304 null null 106.7901ms
+2026-05-13 14:26:53.594 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/swagger/v1/swagger.json - null null
+2026-05-13 14:26:53.755 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 161.0755ms
+2026-05-13 14:26:59.096 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5020/api/group - null null
+2026-05-13 14:26:59.130 +05:00 [INF] Executing endpoint 'WebApi.Controllers.GroupController.GetGroupsAsync (WebApi)'
+2026-05-13 14:26:59.187 +05:00 [INF] Route matched with {action = "GetGroups", controller = "Group"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[Infrastructure.Dtos.GroupsDto.GetGroupDto]] GetGroupsAsync() on controller WebApi.Controllers.GroupController (WebApi).
+2026-05-13 14:26:59.890 +05:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[Infrastructure.Dtos.GroupsDto.GetGroupDto, Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-13 14:26:59.953 +05:00 [INF] Executed action WebApi.Controllers.GroupController.GetGroupsAsync (WebApi) in 748.4475ms
+2026-05-13 14:26:59.963 +05:00 [INF] Executed endpoint 'WebApi.Controllers.GroupController.GetGroupsAsync (WebApi)'
+2026-05-13 14:26:59.973 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5020/api/group - 200 null application/json; charset=utf-8 877.272ms
